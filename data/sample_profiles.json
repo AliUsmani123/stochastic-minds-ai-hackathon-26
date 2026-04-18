@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Ali Ahmed",
+    "degree_program": "BS Computer Science",
+    "semester": 6,
+    "cgpa": 3.4,
+    "skills": ["Python", "Machine Learning", "JavaScript", "React", "SQL"],
+    "interests": ["AI", "Data Science", "Web Development", "Cloud Computing"],
+    "preferred_opportunity_types": ["scholarship", "internship", "competition"],
+    "financial_need": "high",
+    "location_preference": "any",
+    "past_experience": "1 internship at a local startup, participated in 2 hackathons, published 1 research paper on NLP"
+  },
+  {
+    "name": "Fatima Khan",
+    "degree_program": "BS Software Engineering",
+    "semester": 4,
+    "cgpa": 3.7,
+    "skills": ["Java", "Spring Boot", "AWS", "Docker", "Python"],
+    "interests": ["Cloud Computing", "DevOps", "System Design"],
+    "preferred_opportunity_types": ["internship", "workshop", "competition"],
+    "financial_need": "medium",
+    "location_preference": "remote",
+    "past_experience": "AWS Cloud Practitioner certified, contributed to 3 open-source projects"
+  },
+  {
+    "name": "Hassan Raza",
+    "degree_program": "BS Electrical Engineering",
+    "semester": 8,
+    "cgpa": 3.1,
+    "skills": ["MATLAB", "Python", "C++", "Embedded Systems", "IoT"],
+    "interests": ["Robotics", "Embedded Systems", "Research"],
+    "preferred_opportunity_types": ["scholarship", "fellowship", "admission"],
+    "financial_need": "high",
+    "location_preference": "international",
+    "past_experience": "FYP on autonomous drone navigation, 1 conference paper, teaching assistant for 2 semesters"
+  }
+]
